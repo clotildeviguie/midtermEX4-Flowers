@@ -1,0 +1,7 @@
+body{background-color: rgb(255, 255, 199);margin: 80px;}
+header{background-color: antiquewhite;width: 90%;}
+section{background-color: rgb(255, 190, 128);width: 90%; padding: 5%;}
+p{text-align: justify;}
+h1{color: rgb(255, 218, 246);background-color: rgb(226, 43, 134);border-radius: 20%; height: 100px;text-align: center;}
+h2{color: rgb(238, 1, 72);background-color: rgb(241, 202, 3);}
+footer{width: 25%; text-align: center;}
